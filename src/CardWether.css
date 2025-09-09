@@ -1,0 +1,22 @@
+ .responsImg{
+        width: 230px;
+    }
+       .FontTemp{
+        font-size:100px;
+        font-weight:20;
+        margin:0px;
+    }
+
+@media (max-width :414px) {
+    .responsImg{
+        width: 200px;
+    }
+}
+@media (max-width :380px) {
+    .responsImg{
+        width: 160px;
+    }
+    .FontTemp{
+        font-size:70px;
+    }
+}
